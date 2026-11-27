@@ -1,10 +1,8 @@
-"""
-Nombre: Jhon Yandun
-Programa: Ingeniería de Sistemas - UNAD
-Curso: Fundamentos de Programación 606
-Fase 5 - Evaluación Final POA
-Problema 3: Gestión de reabastecimiento de inventario
-"""
+#Nombre: Jhon Yandun
+#Programa: Ingeniería de Sistemas - UNAD
+#Curso: Fundamentos de Programación 606
+#Fase 5 - Evaluación Final POA
+#Problema 3: Gestión de reabastecimiento de inventario
 
 # ---------------------------------------------------------
 # 1. FUNCIÓN PRINCIPAL DE LÓGICA DE NEGOCIO (REQUISITO)
